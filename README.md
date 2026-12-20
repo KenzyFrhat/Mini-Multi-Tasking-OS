@@ -17,25 +17,25 @@ A miniature operating system developed in **8086 Assembly Language**, featuring 
 
 The main interface brings task management, live task output, system metrics, and the command shell together.
 
-![Main system interface](assets/overview.png)
+![Main system interface](assets/System-Interface.png)
 
 ### Task Information
 
 Inspect an individual task, including its state, total runs, and saved execution context.
 
-![Task information](assets/task-information.png)
+![Task information](assets/Task-Information.png)
 
 ### Task Control
 
 Pause and terminate tasks using the command shell, with status feedback shown in the console.
 
-![Task control](assets/task-control.png)
+![Task control](assets/Task-Control.png)
 
 ### System Status
 
 View system-wide information, including the current task, total tasks, dispatch count, context switches, and system tick.
 
-![System status](assets/system-status.png)
+![System status](assets/System-Status.png)
 
 ## Technologies
 
